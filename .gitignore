@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Project & local document indexes (never commit private team docs/indexes)
+.DS_Store
+.ruff_cache/
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+data/vault.db*
+data/demo_workspace/
+data/real_docs/
